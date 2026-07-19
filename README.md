@@ -2,10 +2,10 @@
 
 ## Student and Project Information
 
-- Student name:
-- GitHub username:
-- Project title:
-- Application purpose:
+- Student name: Joseph Mozie
+- GitHub username: jmozie5
+- Project title: Secure Password Manager
+- Application purpose: My application is a Secure Password Manager built in Python that helps users organize and manage their login information for different websites and apps. Users can add, search, update, and delete account information, and all data will be saved in a CSV file so it can be accessed later. The application will also include a basic password strength checker to encourage users to create stronger passwords.
 
 ## How to Run the Application
 
