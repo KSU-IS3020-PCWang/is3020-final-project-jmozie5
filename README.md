@@ -9,24 +9,36 @@
 
 ## How to Run the Application
 
-Explain the required Python version, required files, and the exact steps for starting the application in PyCharm.
+Open the project in PyCharm.
+Run main.py.
+Use the menu options to manage account information.
 
 ## Major Features
 
-List the major user-facing features implemented in the final application.
+- Add new accounts
+- View all saved accounts
+- Search for an account by website
+- Update account passwords
+- Delete accounts
+- Password strength validation
+- CSV file storage
 
 ## Python Concepts Used
 
-Explain how the application uses functions, collections, conditionals, loops, file persistence, and exception handling.
+This application uses functions to organize the code into smaller tasks. Lists and dictionaries are used to store account information while the program is running. Loops keep the menu active until the user exits, and conditionals control program decisions. The program also uses try/except to handle missing files and the csv module to save and load account information.
 
 ## Data Files
 
-Describe each CSV or JSON file and provide a brief explanation of its fields.
+The project uses one CSV file named `accounts.csv`.
 
+Each record contains:
+- Website
+- Username
+- Password
 ## Testing Summary
 
-Describe the major scenarios tested, including invalid input and file-related errors.
+ I tested every menu option to make sure the application worked correctly. I verified that users can add, search, update, display, and delete accounts. I also tested weak passwords, invalid menu choices, and confirmed that account information is saved correctly after exiting the program.
 
 ## AI Use
 
-Complete `AI_USAGE.md` and summarize the most important AI-assisted improvements here.
+AI was used to help improve the overall structure of the program, provide suggestions for organizing functions, and assist with documentation. All code was reviewed, tested, and modified as needed before submission.
